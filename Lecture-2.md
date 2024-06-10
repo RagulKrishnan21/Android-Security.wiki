@@ -57,6 +57,28 @@ pm list packages has various options to configure the output.-3 option is used t
 
 ``ps -A | grep youtube``
 
+![image](https://github.com/RagulKrishnan21/Android-Security/assets/140303514/d22ce95a-021c-4fe9-bd96-28f0bf06f6a2)
+
+pm path is used to get the path of the installed APK file.
+
+`pm  path com.google.android.youtube`
+
+![image](https://github.com/RagulKrishnan21/Android-Security/assets/140303514/a9e1a2cc-2dcd-4a14-b8e3-1693f19ae46a)
+
+then Exit
+
+`adb pull /product/app/YouTube/YouTube.apk`
+
+![image](https://github.com/RagulKrishnan21/Android-Security/assets/140303514/956782e4-7039-47ae-a9dd-e3d868882db9)
+
+`dir`
+
+![image](https://github.com/RagulKrishnan21/Android-Security/assets/140303514/888658cc-c235-427b-990c-8165d4075672)
+
+`echo "This is some file" > somefile.txt`
+
+`adb push somefile.txt /sdcard/`
+
 
 
 
